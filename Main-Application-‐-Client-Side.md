@@ -16,3 +16,4 @@
 
 [Project Asset Folder Based Backups Page](https://github.com/guardian/pluto-core/wiki/Project-Asset-Folder-Based-Backups-Page)
 
+[New Project Page](https://github.com/guardian/pluto-core/wiki/New-Project-Page)
