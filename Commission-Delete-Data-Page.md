@@ -10,3 +10,6 @@
 10. If selected, any data on the SAN and attached Vidispine items should evently get deleted if Storage Tier is working and the project records have not been deleted.
 11. If selected, any Object Matrix data should evently get deleted if Storage Tier is working and the project records have not been deleted.
 12. If selected, any S3 data should be deleted.
+13. If a deletion attempt has been made for this commission, the Storage Area Network Data Delete Job Outcomes section should display.
+14. A box should should for each project where SAN deletion has been attempted.
+15. Data about any items that could not be deleted should display in the boxes along with a link to the item page.
