@@ -1,1 +1,1 @@
-[Main Application - Server Side](https://github.com/guardian/pluto-core/wiki/Main-Application-%E2%80%90-Server-Side)1
+[Main Application - Server Side](https://github.com/guardian/pluto-core/wiki/Main-Application-%E2%80%90-Server-Side)
