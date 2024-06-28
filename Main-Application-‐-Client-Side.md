@@ -5,3 +5,5 @@
 [Commission Delete Data Page](https://github.com/guardian/pluto-core/wiki/Commission-Delete-Data-Page)
 
 [New Commission Page](https://github.com/guardian/pluto-core/wiki/New-Commission-Page)
+
+[Project List Page](https://github.com/guardian/pluto-core/wiki/Project-List-Page)
