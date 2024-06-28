@@ -1,4 +1,4 @@
-1. NEW button should link to new working group page.
+1. NEW button should link to the new working group page.
 2. Clicking on the column heading in the table should change the sort order.
 3. Data should be displayed correctly in the table.
 4. Clicking on a row should link to the correct edit working group page.
