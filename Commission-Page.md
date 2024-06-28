@@ -13,6 +13,11 @@
 13. The Rows per page menu should work.
 14. The forward and back navigation buttons should work.
 15. Users should not see private projects in the list if they are not owners of that project.
-16. The name filter should work.
-17. Deliverables data should be displayed correctly in the table.
-18. Clicking on a row should link to the correct deliverables bundle page.
+16. Clicking on the bin icon should display a dialogue.
+17. Selecting OKAY in the Delete Project dialogue should cause a status change.
+18. Pressing the OPEN PROJECT button should cause a URL to be accessed which is designed for use with PlutoHelperAgent.
+19. Pressing the ASSET FOLDER button should cause a URL to be accessed which is designed for use with PlutoHelperAgent.
+20. The name filter should work.
+21. Deliverables data should be displayed correctly in the table.
+22. Clicking on a row should link to the correct deliverables bundle page.
+
