@@ -9,3 +9,5 @@
 [Project List Page](https://github.com/guardian/pluto-core/wiki/Project-List-Page)
 
 [Project Page](https://github.com/guardian/pluto-core/wiki/Project-Page)
+
+[Project Delete Data Page](https://github.com/guardian/pluto-core/wiki/Project-Delete-Data-Page)
