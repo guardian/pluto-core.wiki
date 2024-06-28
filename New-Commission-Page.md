@@ -8,4 +8,4 @@
 8. After a commission has been created, 'Your commission has been created!' should be displayed along with three buttons.
 9. The NEW PROJECT button should link to the new project page.
 10. The OPEN COMMISSION button should link to the correct commission page.
-11. The COMMISSIONS LIST button should link to the commissions list page.
+11. The COMMISSIONS LIST button should link to the commission list page.
