@@ -1,1 +1,1 @@
-1
+1. On booting the application should successfully connect to various RabbitMQ exchanges without errors shown in the log.
