@@ -13,4 +13,5 @@
 13. If the project is of type Premiere Pro, After Effects, or Prelude, a working DOWNLOAD PROJECT FILE button should be displayed.
 14. If the project references files not in the main asset folder then a warning should be displayed.
 15. If the above warning is displayed, then a working REMOVE WARNING button should be displayed.
+16. If the project is of type Premiere Pro then a working upload project button should be displayed.
 
