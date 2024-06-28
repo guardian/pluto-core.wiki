@@ -13,4 +13,3 @@
 13. Selecting OKAY in the Delete Project dialogue should cause a status change.
 14. Pressing the OPEN PROJECT button should cause a URL to be accessed which is designed for use with PlutoHelperAgent.
 15. Pressing the ASSET FOLDER button should cause a URL to be accessed which is designed for use with PlutoHelperAgent.
-16. If the project is of type Premiere Pro then a working upload project button should be displayed.
