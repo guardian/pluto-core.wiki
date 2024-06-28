@@ -13,3 +13,5 @@
 [Project Delete Data Page](https://github.com/guardian/pluto-core/wiki/Project-Delete-Data-Page)
 
 [Project Backups Page](https://github.com/guardian/pluto-core/wiki/Project-Backups-Page)
+
+[Project Asset Folder Based Backups Page](https://github.com/guardian/pluto-core/wiki/Project-Asset-Folder-Based-Backups-Page)
