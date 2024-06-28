@@ -7,3 +7,5 @@
 [New Commission Page](https://github.com/guardian/pluto-core/wiki/New-Commission-Page)
 
 [Project List Page](https://github.com/guardian/pluto-core/wiki/Project-List-Page)
+
+[Project Page](https://github.com/guardian/pluto-core/wiki/Project-Page)
