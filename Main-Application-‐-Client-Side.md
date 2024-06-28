@@ -19,3 +19,5 @@
 [New Project Page](https://github.com/guardian/pluto-core/wiki/New-Project-Page)
 
 [Obituaries Page](https://github.com/guardian/pluto-core/wiki/Obituaries-Page)
+
+[Working Groups List Page](https://github.com/guardian/pluto-core/wiki/Working-Groups-List-Page)
