@@ -27,3 +27,5 @@
 [Edit Working Group Page](https://github.com/guardian/pluto-core/wiki/Edit-Working-Group-Page)
 
 [Project Files Page](https://github.com/guardian/pluto-core/wiki/Project-Files-Page)
+
+[Storages Page](https://github.com/guardian/pluto-core/wiki/Storages-Page)
