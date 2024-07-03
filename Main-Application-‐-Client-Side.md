@@ -55,3 +55,5 @@
 [Premiere Pro Versions Page](https://github.com/guardian/pluto-core/wiki/Premiere-Pro-Versions-Page)
 
 [Validate Project Files Page](https://github.com/guardian/pluto-core/wiki/Validate-Project-Files-Page)
+
+[Validate Project Files Job Page](https://github.com/guardian/pluto-core/wiki/Validate-Project-Files-Job-Page)
