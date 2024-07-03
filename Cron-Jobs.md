@@ -1,4 +1,4 @@
-These can be started manually from the Cron Jobs section in the vidispine5-test namespace using Kubernetes Dashboard.
+These can be started manually from the Cron Jobs section in the pluto-ng-dev namespace using Kubernetes Dashboard.
 
 [Project File Backup Job](https://github.com/guardian/pluto-core/wiki/Project-File-Backup-Job)
 
