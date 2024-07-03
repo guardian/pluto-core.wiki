@@ -61,3 +61,5 @@
 [Post Run Actions Page](https://github.com/guardian/pluto-core/wiki/Post-Run-Actions-Page)
 
 [Edit Post Run Action Page](https://github.com/guardian/pluto-core/wiki/Edit-Post-Run-Action-Page)
+
+[Delete Post Run Action Page](https://github.com/guardian/pluto-core/wiki/Delete-Post-Run-Action-Page)
