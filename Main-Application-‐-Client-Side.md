@@ -65,3 +65,5 @@
 [Delete Post Run Action Page](https://github.com/guardian/pluto-core/wiki/Delete-Post-Run-Action-Page)
 
 [Server Defaults Page](https://github.com/guardian/pluto-core/wiki/Server-Defaults-Page)
+
+[Deletion Records Page](https://github.com/guardian/pluto-core/wiki/Deletion-Records-Page)
