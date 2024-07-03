@@ -52,4 +52,4 @@
 
 [Delete Project Template Page](https://github.com/guardian/pluto-core/wiki/Delete-Project-Template-Page)
 
-[Premiereb Pro Versions Page](https://github.com/guardian/pluto-core/wiki/Premiere-Pro-Versions-Page)
+[Premiere Pro Versions Page](https://github.com/guardian/pluto-core/wiki/Premiere-Pro-Versions-Page)
