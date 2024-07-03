@@ -29,3 +29,5 @@
 [Project Files Page](https://github.com/guardian/pluto-core/wiki/Project-Files-Page)
 
 [Storages Page](https://github.com/guardian/pluto-core/wiki/Storages-Page)
+
+[New Storage Page](https://github.com/guardian/pluto-core/wiki/New-Storage-Page)
