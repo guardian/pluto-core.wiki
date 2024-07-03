@@ -33,3 +33,5 @@
 [New Storage Page](https://github.com/guardian/pluto-core/wiki/New-Storage-Page)
 
 [Edit Storage Page](https://github.com/guardian/pluto-core/wiki/Edit-Storage-Page)
+
+[Project Types Page](https://github.com/guardian/pluto-core/wiki/Project-Types-Page)
