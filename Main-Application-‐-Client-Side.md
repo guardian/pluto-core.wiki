@@ -37,3 +37,5 @@
 [Delete Storage Page](https://github.com/guardian/pluto-core/wiki/Delete-Storage-Page)
 
 [Project Types Page](https://github.com/guardian/pluto-core/wiki/Project-Types-Page)
+
+[New Project Type Page](https://github.com/guardian/pluto-core/wiki/New-Project-Type-Page)
