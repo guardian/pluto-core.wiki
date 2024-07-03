@@ -47,3 +47,5 @@
 [Project Templates Page](https://github.com/guardian/pluto-core/wiki/Project-Templates-Page)
 
 [New Project Template Page](https://github.com/guardian/pluto-core/wiki/New-Project-Template-Page)
+
+[Edit Project Template Page](https://github.com/guardian/pluto-core/wiki/Edit-Project-Template-Page)
