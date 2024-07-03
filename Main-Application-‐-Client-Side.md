@@ -67,3 +67,5 @@
 [Server Defaults Page](https://github.com/guardian/pluto-core/wiki/Server-Defaults-Page)
 
 [Deletion Records Page](https://github.com/guardian/pluto-core/wiki/Deletion-Records-Page)
+
+[Deletion Record Page](https://github.com/guardian/pluto-core/wiki/Deletion-Record-Page)
